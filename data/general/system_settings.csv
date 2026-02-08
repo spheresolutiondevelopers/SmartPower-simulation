@@ -1,0 +1,5 @@
+key,value,description
+enable_real_weather,True,Use real weather data
+enable_forecasting,True,Enable load forecasting
+enable_optimization,True,Enable real-time optimization
+enable_visualization,True,Enable real-time visualization

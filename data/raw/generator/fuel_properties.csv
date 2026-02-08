@@ -1,0 +1,6 @@
+fuel_type,energy_density_mj_per_l,energy_density_kwh_per_l,co2_emissions_kg_per_kwh,nox_emissions_g_per_kwh,sox_emissions_g_per_kwh,particulate_emissions_g_per_kwh,typical_cost_per_l,cost_range_per_l_min,cost_range_per_l_max,storage_requirement,shelf_life_months,flash_point_c,autoignition_temp_c,lhv_mj_per_kg,density_kg_per_l,carbon_content_percent,hydrogen_content_percent,sulfur_content_percent,ash_content_percent
+Diesel,38.6,10.7,2.68,3.2,0.4,0.08,1.2,0.9,1.5,Above ground tanks,12,55,210,42.8,0.85,86.2,13.8,0.001,0.01
+Natural Gas,0.038,0.0106,1.8,1.5,0.001,0.02,0.4,0.25,0.6,Pipelines or CNG tanks,Unlimited,-188,580,50.0,0.0008,75.0,25.0,0.0001,0.0
+Propane,25.3,7.03,2.3,2.8,0.01,0.05,0.8,0.6,1.0,Pressurized tanks,Unlimited,-104,470,46.3,0.51,81.7,18.3,0.0005,0.0
+Biogas,0.025,0.0069,0.1,1.8,0.002,0.03,0.3,0.15,0.45,Gas holders or tanks,Limited,-188,580,25.0,0.0012,40.0,8.0,0.001,0.0
+Hydrogen,0.0108,0.003,0.0,0.1,0.0,0.0,8.0,5.0,12.0,High-pressure or cryogenic,Unlimited,-253,560,120.0,9e-05,0.0,100.0,0.0,0.0

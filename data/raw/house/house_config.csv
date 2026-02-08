@@ -1,0 +1,13 @@
+Parameter,Value,Unit,Description,Category,Min Value,Max Value,Default Value,Widget Type
+avg_occupants,2.5,persons,Average number of occupants per house,Household,1.0,10.0,2.5,DoubleSpinBox
+avg_floor_area,120,m²,Average floor area of houses,Household,50,500,120,SpinBox
+house_types,Uniform,,Distribution of house types,Household,,,Uniform,ComboBox
+occupancy_pattern,Standard,,Typical occupancy pattern,Household,,,Standard,ComboBox
+base_load_mean,0.5,kW,Mean base load per house,Load,0.1,2.0,0.5,DoubleSpinBox
+base_load_std,0.1,kW,Standard deviation of base load,Load,0.01,0.5,0.1,DoubleSpinBox
+hvac_penetration,80,%,Percentage of houses with HVAC,Load,0,100,80,DoubleSpinBox
+temp_sensitivity,0.3,,Temperature sensitivity factor,Load,0,1,0.3,DoubleSpinBox
+ev_penetration,30,%,Percentage of houses with EVs,EV,0,100,30,DoubleSpinBox
+ev_battery_capacity,40,kWh,Average EV battery capacity,EV,20,100,40,SpinBox
+ev_charging_power,7.0,kW,Average EV charging power,EV,3.0,22.0,7.0,DoubleSpinBox
+ev_charging_hours,"18-24, 0-6",,Preferred EV charging hours,EV,,,"18-24, 0-6",LineEdit

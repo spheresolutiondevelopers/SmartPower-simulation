@@ -1,0 +1,5 @@
+key,value,description
+logging_level,normal,Logging level
+cache_size_mb,1000,Cache size in MB
+parallel_processing,True,Enable parallel processing
+autosave_minutes,10,Auto-save interval in minutes

@@ -1,0 +1,34 @@
+{
+  "initialization_date": "2026-02-08T12:23:21.767195",
+  "files_created": [
+    "data\\raw\\weather\\weather_config.csv",
+    "data\\raw\\weather\\api_providers.csv",
+    "data\\raw\\weather\\cache\\cache_metadata.csv"
+  ],
+  "default_config": {
+    "data_source": "real_api",
+    "use_real_data": true,
+    "location_lat": 40.7128,
+    "location_lon": -74.006,
+    "city": "\ud83d\uddfd New York, USA",
+    "timezone": "auto",
+    "api_provider": "open_meteo",
+    "api_key": "",
+    "update_frequency": 60,
+    "cache_enabled": true,
+    "cache_days": 7,
+    "forecast_days": 7,
+    "historical_days": 30,
+    "parameters": {
+      "temperature": true,
+      "humidity": true,
+      "solar_irradiance": true,
+      "cloud_cover": true,
+      "wind_speed": true,
+      "precipitation": false,
+      "wind_direction": false,
+      "pressure": false
+    }
+  },
+  "cache_location": "data\\raw\\weather\\cache"
+}

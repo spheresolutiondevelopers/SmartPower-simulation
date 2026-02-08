@@ -1,0 +1,46 @@
+/* Dark theme stylesheet */
+
+QMainWindow {
+    background-color: #1a1a2e;
+}
+
+/* Navigation */
+QWidget#navigationSidebar {
+    background-color: #16213e;
+}
+
+/* Title bar */
+QWidget#titleBar {
+    background-color: #0f3460;
+}
+
+/* Status bar */
+QWidget#statusBar {
+    background-color: #0f3460;
+}
+
+/* Page background */
+BasePage {
+    background-color: #1a1a2e;
+}
+
+/* Cards */
+ModernCard {
+    background-color: #222831;
+    border: 1px solid #393e46;
+}
+
+/* Text colors */
+QLabel {
+    color: #eeeeee;
+}
+
+/* Buttons in dark theme */
+QPushButton {
+    background-color: #00adb5;
+    color: #eeeeee;
+}
+
+QPushButton:hover {
+    background-color: #0097a7;
+}

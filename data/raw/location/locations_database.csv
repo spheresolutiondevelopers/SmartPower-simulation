@@ -1,0 +1,9 @@
+location_name,city,country,latitude,longitude,description,is_preset,created_at,last_used
+🗽 New York Microgrid,New York,🇺🇸 USA,40.7128,-74.006,Smart grid simulation for urban microgrid,True,2026-02-03T18:03:47.642594,2026-02-03T18:03:47.642697
+🏰 London Test Grid,London,🇬🇧 UK,51.5074,-0.1278,UK test grid for renewable integration,True,2026-02-03T18:03:47.642594,2026-02-03T18:03:47.642697
+🗼 Tokyo Smart Grid,Tokyo,🇯🇵 Japan,35.6762,139.6503,Advanced smart grid in metropolitan Tokyo,True,2026-02-03T18:03:47.642594,2026-02-03T18:03:47.642697
+🎡 Sydney Renewable,Sydney,🇦🇺 Australia,-33.8688,151.2093,Renewable energy project in Sydney,True,2026-02-03T18:03:47.642594,2026-02-03T18:03:47.642697
+🇩🇪 Berlin Microgrid,Berlin,🇩🇪 Germany,52.52,13.405,German microgrid with battery storage,True,2026-02-03T18:03:47.642594,2026-02-03T18:03:47.642697
+🌞 California Solar Farm,Los Angeles,🇺🇸 USA,34.0522,-118.2437,Large-scale solar farm in California,True,2026-02-03T18:03:47.642594,2026-02-03T18:03:47.642697
+💨 Texas Wind Grid,Austin,🇺🇸 USA,30.2672,-97.7431,Wind-powered grid in Texas,True,2026-02-03T18:03:47.642594,2026-02-03T18:03:47.642697
+☀️ Dubai Solar Project,Dubai,🇦🇪 UAE,25.2048,55.2708,Solar project in desert environment,True,2026-02-03T18:03:47.642594,2026-02-03T18:03:47.642697

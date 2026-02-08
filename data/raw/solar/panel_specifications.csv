@@ -1,0 +1,6 @@
+parameter,value,unit,min,max,step,decimals,widget_type,options
+Panel Efficiency,18.0,%,5.0,30.0,0.5,1.0,QDoubleSpinBox,
+Temperature Coefficient,-0.004,%/°C,-1.0,0.0,0.001,3.0,QDoubleSpinBox,
+Panel Technology,Monocrystalline Silicon,,,,,,QComboBox,"Monocrystalline Silicon,Polycrystalline Silicon,Thin Film (CdTe),Thin Film (CIGS),PERC,HJT,Bifacial"
+Annual Degradation,0.5,%/year,0.0,5.0,0.1,2.0,QDoubleSpinBox,
+Soiling Losses,2.0,%,0.0,10.0,0.5,1.0,QDoubleSpinBox,

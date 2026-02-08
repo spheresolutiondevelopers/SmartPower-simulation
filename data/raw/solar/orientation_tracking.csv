@@ -1,0 +1,5 @@
+parameter,value,unit,min,max,step,decimals,widget_type,options
+Tilt Angle,30,°,0.0,90.0,1.0,0.0,QSlider,
+Azimuth Angle,180,°,0.0,360.0,1.0,0.0,QSlider,
+Tracking System,Fixed,,,,,,QComboBox,"Fixed,Single-Axis Tracking,Dual-Axis Tracking,Seasonal Adjustment"
+Shading Losses,5.0,%,0.0,100.0,0.5,1.0,QDoubleSpinBox,

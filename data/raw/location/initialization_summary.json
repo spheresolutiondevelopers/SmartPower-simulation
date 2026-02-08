@@ -1,0 +1,30 @@
+{
+  "initialization_date": "2026-02-08T12:23:30.105031",
+  "files_created": [
+    "data\\raw\\location\\current_location.csv",
+    "data\\raw\\location\\geographic_settings.csv",
+    "data\\raw\\location\\locations_database.csv",
+    "data\\raw\\location\\climate_zones.csv",
+    "data\\raw\\location\\koppen_classifications.csv",
+    "data\\raw\\location\\regions.csv",
+    "data\\raw\\location\\timezones.csv"
+  ],
+  "file_sizes": {
+    "current_location.csv": 246,
+    "geographic_settings.csv": 205,
+    "locations_database.csv": 1364,
+    "climate_zones.csv": 789,
+    "koppen_classifications.csv": 2234,
+    "regions.csv": 657,
+    "timezones.csv": 932
+  },
+  "record_counts": {
+    "current_location.csv": 1,
+    "geographic_settings.csv": 1,
+    "locations_database.csv": 8,
+    "climate_zones.csv": 8,
+    "koppen_classifications.csv": 20,
+    "regions.csv": 7,
+    "timezones.csv": 10
+  }
+}

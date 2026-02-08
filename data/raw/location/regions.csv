@@ -1,0 +1,8 @@
+region_name,description,country_count,area_sq_km_million,population_million,timezone_range
+🌎 North America,"United States, Canada, Mexico",23,24.71,592,UTC-10 to UTC+0
+🇪🇺 Europe,European Union and surrounding countries,44,10.18,747,UTC-1 to UTC+5
+🌏 Asia,"East Asia, Southeast Asia, South Asia",48,44.58,4695,UTC+2 to UTC+12
+🇧🇷 South America,Latin American countries,12,17.84,434,UTC-5 to UTC-2
+🌍 Africa,African continent,54,30.37,1417,UTC-1 to UTC+4
+🇦🇺 Australia/Oceania,"Australia, New Zealand, Pacific Islands",14,8.56,45,UTC+8 to UTC+14
+🇸🇦 Middle East,Middle Eastern and Gulf countries,17,6.96,471,UTC+2 to UTC+4

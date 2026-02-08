@@ -1,0 +1,6 @@
+parameter,value,unit,description,category,data_type,min_value,max_value,default_value,last_modified,color_code
+charge_efficiency,0.95,%,Battery charging efficiency,efficiency,float,80,99,95,2026-02-d 07:28:28,#22c55e
+discharge_efficiency,0.95,%,Battery discharging efficiency,efficiency,float,80,99,95,2026-02-d 07:28:28,#22c55e
+max_charge_rate_kw,5.00,kW,Maximum charging power,power,float,1,100,5,2026-02-d 07:28:28,#22c55e
+max_discharge_rate_kw,5.00,kW,Maximum discharging power,power,float,1,100,5,2026-02-d 07:28:28,#ef4444
+c_rate,0.50,C,Charge/discharge rate,rate,float,0.1,5,0.5,2026-02-d 07:28:28,#a855f7

@@ -1,0 +1,7 @@
+parameter,value,unit,description,category,data_type,min_value,max_value,default_value,last_modified
+battery_chemistry,Lithium-ion (NMC),,Type of battery chemistry,chemistry,string,,,Lithium-ion (NMC),2026-02-d 07:28:28
+nominal_voltage,48.00,V,Nominal operating voltage,electrical,float,12,1000,48,2026-02-d 07:28:28
+depth_of_discharge,0.90,%,Maximum depth of discharge,performance,float,50,100,90,2026-02-d 07:28:28
+temp_min,-10.00,°C,Minimum operating temperature,environmental,float,-30,30,-10,2026-02-d 07:28:28
+temp_max,45.00,°C,Maximum operating temperature,environmental,float,0,60,45,2026-02-d 07:28:28
+self_discharge_rate,0.03,%/month,Monthly self-discharge rate,performance,float,0,20,3,2026-02-d 07:28:28

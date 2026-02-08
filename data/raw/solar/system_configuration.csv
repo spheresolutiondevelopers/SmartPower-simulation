@@ -1,0 +1,6 @@
+parameter,value,unit,min,max,step,decimals,widget_type,options
+Total Capacity,250,kW,0.0,10000.0,10.0,0.0,QDoubleSpinBox,
+Number of Systems,50,systems,1.0,1000.0,1.0,0.0,QSpinBox,
+Average System Size,5,kW,1.0,100.0,0.5,1.0,QDoubleSpinBox,
+Size Distribution,Normal Distribution,,,,,,QComboBox,"Uniform,Normal Distribution,Log-normal,Custom Distribution"
+Solar Penetration,50,%,0.0,100.0,1.0,0.0,QSlider,

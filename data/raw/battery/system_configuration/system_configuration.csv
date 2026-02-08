@@ -1,0 +1,7 @@
+parameter,value,unit,description,category,data_type,min_value,max_value,default_value,last_modified
+total_capacity_kwh,510.00,kWh,Total battery system capacity,capacity,float,0,10000,500,2026-02-d 07:28:28
+num_batteries,50,units,Number of individual battery units,quantity,int,1,1000,50,2026-02-d 07:28:28
+avg_battery_size_kwh,10.00,kWh,Average capacity per battery,capacity,float,1,100,10,2026-02-d 07:28:28
+size_distribution,normal,,Distribution of battery sizes,distribution,string,,,normal,2026-02-d 07:28:28
+battery_penetration,0.30,%,Percentage of houses with batteries,penetration,float,0,100,30,2026-02-d 07:28:28
+initial_soc,0.50,%,Initial state of charge,state,float,0,100,50,2026-02-d 07:28:28

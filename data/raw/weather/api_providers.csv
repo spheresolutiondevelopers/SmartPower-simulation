@@ -1,0 +1,6 @@
+provider_id,display_name,base_url,requires_key,rate_limit_per_day,free_tier,historical_data,forecast_data,hourly_data,documentation_url,last_updated
+open_meteo,🌤️ Open-Meteo (Free),https://api.open-meteo.com/v1/,False,10000,True,True,True,True,https://open-meteo.com/,2026-02-03T20:19:42.642428
+openweathermap,☁️ OpenWeatherMap,https://api.openweathermap.org/data/2.5/,True,1000,True,True,True,True,https://openweathermap.org/api,2026-02-03T20:19:42.642428
+weatherapi,🌦️ WeatherAPI,http://api.weatherapi.com/v1/,True,1000000,False,True,True,True,https://www.weatherapi.com/docs/,2026-02-03T20:19:42.642428
+visualcrossing,🌍 Visual Crossing,https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/,True,1000,False,True,True,True,https://www.visualcrossing.com/weather-api,2026-02-03T20:19:42.642428
+custom,⚙️ Custom API,,True,0,False,False,False,False,,2026-02-03T20:19:42.642428

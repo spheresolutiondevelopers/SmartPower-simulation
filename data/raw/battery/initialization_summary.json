@@ -1,0 +1,103 @@
+{
+  "initialization_date": "2026-02-01T21:32:28.244326",
+  "data_path": "C:\\dev\\smartgrid-optimization\\data",
+  "results": {
+    "system_configuration": true,
+    "specifications": true,
+    "performance": true,
+    "economics": true,
+    "battery_types": true
+  },
+  "csv_files": {
+    "system_configuration": {
+      "path": "raw\\battery\\system_configuration\\system_configuration.csv",
+      "headers": [
+        "parameter",
+        "value",
+        "unit",
+        "description",
+        "category",
+        "data_type",
+        "min_value",
+        "max_value",
+        "default_value",
+        "last_modified"
+      ],
+      "row_count": 6
+    },
+    "specifications": {
+      "path": "raw\\battery\\specifications\\specifications.csv",
+      "headers": [
+        "parameter",
+        "value",
+        "unit",
+        "description",
+        "category",
+        "data_type",
+        "min_value",
+        "max_value",
+        "default_value",
+        "last_modified"
+      ],
+      "row_count": 6
+    },
+    "performance": {
+      "path": "raw\\battery\\performance\\performance.csv",
+      "headers": [
+        "parameter",
+        "value",
+        "unit",
+        "description",
+        "category",
+        "data_type",
+        "min_value",
+        "max_value",
+        "default_value",
+        "last_modified",
+        "color_code"
+      ],
+      "row_count": 5
+    },
+    "economics": {
+      "path": "raw\\battery\\economics\\economics.csv",
+      "headers": [
+        "parameter",
+        "value",
+        "unit",
+        "description",
+        "category",
+        "data_type",
+        "min_value",
+        "max_value",
+        "default_value",
+        "last_modified",
+        "lcos_value",
+        "lcos_status"
+      ],
+      "row_count": 6
+    },
+    "battery_types": {
+      "path": "raw\\battery\\battery_types\\battery_types.csv",
+      "headers": [
+        "model",
+        "capacity_kwh",
+        "chemistry",
+        "efficiency_percent",
+        "cycles",
+        "lifetime_years",
+        "cost_per_kwh",
+        "power_kw",
+        "manufacturer",
+        "voltage",
+        "weight_kg",
+        "dimensions",
+        "warranty_years",
+        "temperature_range",
+        "soc_range",
+        "created_date",
+        "last_updated"
+      ],
+      "row_count": 10
+    }
+  }
+}

@@ -1,0 +1,7 @@
+Tariff Name,Tariff Type,Peak Price ($/kWh),Off-Peak Price ($/kWh),Demand Charge ($/kW-m),Peak Hours
+Residential TOU,TOU,0.25,0.15,15,17-21
+Commercial TOU,TOU,0.30,0.18,20,8-18
+Industrial,Flat,0.12,0.12,25,N/A
+Net Metering,Net,0.25,0.15,0,N/A
+Critical Peak,CPP,1.50,0.15,30,14-20
+Real-time,Dynamic,0.35,0.10,15,Variable

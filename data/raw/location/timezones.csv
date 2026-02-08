@@ -1,0 +1,11 @@
+timezone_display,timezone_id,utc_offset,utc_offset_hours,dst_observed,dst_name,countries
+🇺🇸 America/New_York,America/New_York,-05:00,-5,True,EDT,"USA (Eastern), Canada, Caribbean"
+🇺🇸 America/Chicago,America/Chicago,-06:00,-6,True,CDT,"USA (Central), Canada, Mexico"
+🇺🇸 America/Denver,America/Denver,-07:00,-7,True,MDT,"USA (Mountain), Canada, Mexico"
+🇺🇸 America/Los_Angeles,America/Los_Angeles,-08:00,-8,True,PDT,"USA (Pacific), Canada"
+🇬🇧 Europe/London,Europe/London,+00:00,0,True,BST,"UK, Ireland, Portugal"
+🇫🇷 Europe/Paris,Europe/Paris,+01:00,1,True,CEST,"France, Germany, Spain, Italy"
+🇩🇪 Europe/Berlin,Europe/Berlin,+01:00,1,True,CEST,"Germany, Austria, Switzerland"
+🇯🇵 Asia/Tokyo,Asia/Tokyo,+09:00,9,False,No DST,Japan
+🇨🇳 Asia/Shanghai,Asia/Shanghai,+08:00,8,False,No DST,China
+🇦🇺 Australia/Sydney,Australia/Sydney,+10:00,10,True,AEDT,Australia (Eastern)

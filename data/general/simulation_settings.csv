@@ -1,0 +1,5 @@
+key,value,description
+num_houses,50,Number of houses to simulate
+simulation_days,30,Simulation duration in days
+timestep_minutes,5,Time step in minutes
+random_seed,42,Random seed (0 for random)

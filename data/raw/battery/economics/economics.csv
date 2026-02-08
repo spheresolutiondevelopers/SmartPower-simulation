@@ -1,0 +1,7 @@
+parameter,value,unit,description,category,data_type,min_value,max_value,default_value,last_modified,lcos_value,lcos_status
+capital_cost,300.00,$/kWh,Initial capital cost per kWh,cost,float,100,2000,300,2026-02-d 07:28:28,0.185,Good
+om_cost,15.00,$/kW-year,Annual operation & maintenance cost,cost,float,0,100,15,2026-02-d 07:28:28,0.185,Good
+cycle_life,5000,cycles,Total charge-discharge cycles,lifetime,int,100,10000,5000,2026-02-d 07:28:28,0.185,Good
+calendar_life,10,years,Expected calendar life,lifetime,int,1,20,10,2026-02-d 07:28:28,0.185,Good
+degradation_rate,0.03,%/year,Annual capacity degradation,degradation,float,0,10,2.5,2026-02-d 07:28:28,0.185,Good
+warranty_period,10,years,Manufacturer warranty period,warranty,int,1,20,10,2026-02-d 07:28:28,0.185,Good

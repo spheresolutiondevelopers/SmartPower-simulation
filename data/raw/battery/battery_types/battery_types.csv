@@ -1,0 +1,5 @@
+model,capacity_kwh,chemistry,efficiency_percent,cycles,lifetime_years,cost_per_kwh,power_kw,manufacturer,voltage,weight_kg,dimensions,warranty_years,temperature_range,soc_range,created_date,last_updated
+Tesla Powerwall 2,13.5,Lithium-ion (NMC),90,10000,15,450,7,Tesla,48,135,800x600x300mm,15,-10 to 45,0-100,2026-02-03 07:28:28,2026-02-03 07:28:28
+LG Chem RESU,9.8,Lithium-ion (NMC),95,6000,10,650,5,LG,48,98,600x400x200mm,10,-10 to 45,0-100,2026-02-03 07:28:28,2026-02-03 07:28:28
+BYD B-Box,10.2,Lithium-ion (LFP),92,8000,15,350,5,BYD,48,102,800x600x300mm,15,-10 to 45,0-100,2026-02-03 07:28:28,2026-02-03 07:28:28
+Sonnen Eco,10,Lithium-ion (LFP),96,10000,20,850,4.5,Sonnen,48,100,800x600x300mm,20,-10 to 45,0-100,2026-02-03 07:28:28,2026-02-03 07:28:28

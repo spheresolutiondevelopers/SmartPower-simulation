@@ -1,0 +1,22 @@
+parameter,value,unit,category,description
+Number of Generators,3,units,Configuration,Total number of generator units in the system
+Total Capacity (kW),500.0,kW,Configuration,Total installed generator capacity
+Average Generator Size (kW),170.0,kW,Configuration,Average size of individual generators
+Generator Type,Diesel,type,Configuration,Primary generator technology type
+Operating Mode,Peak Shaving,mode,Configuration,Main operating strategy for generators
+Fuel Type,Natural Gas,type,Fuel,Primary fuel type for generators
+Fuel Consumption (L/kWh),0.3,L/kWh,Fuel,Fuel consumption rate per kWh generated
+Fuel Cost ($/L),0.4,$/L,Fuel,Cost of fuel per liter
+Fuel Storage (L),5000.0,L,Fuel,Total on-site fuel storage capacity
+CO2 Emissions (kg CO₂/kWh),1.8,kg CO₂/kWh,Fuel,CO2 emissions factor per kWh
+Minimum Load (%),30.0,%,Operational,Minimum operating load as percentage of capacity
+Ramp Rate (%/minute),20.0,%/minute,Operational,Maximum ramp rate for load changes
+Startup Time (minutes),5.0,minutes,Operational,Time required to start from cold state
+Minimum Runtime (hours),1.0,hours,Operational,Minimum continuous runtime once started
+Maintenance Interval (hours),500,hours,Operational,Hours between scheduled maintenance
+Capital Cost ($/kW),850.0,$/kW,Economic,Capital cost per kW of installed capacity
+O&M Cost ($/kWh),0.038,$/kWh,Economic,Operation and maintenance cost per kWh
+Lifetime (years),25,years,Economic,Expected operational lifetime
+Efficiency (%),33.2,%,Economic,Electrical efficiency at rated load
+Configuration Version,1.0.0,version,System,Configuration file version
+Last Updated,2026-02-02 17:54:34,timestamp,System,Timestamp of last configuration update

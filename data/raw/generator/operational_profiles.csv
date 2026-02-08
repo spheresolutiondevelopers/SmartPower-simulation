@@ -1,0 +1,7 @@
+operating_mode,typical_capacity_factor,annual_operating_hours,average_load_factor,typical_daily_starts,typical_runtime_hours,maintenance_interval_multiplier,fuel_consumption_multiplier,efficiency_adjustment,description
+Peak Shaving,0.15,1300,0.85,2.0,4,1.2,1.05,-0.02,Operates during peak demand periods to reduce grid electricity costs
+Base Load,0.85,7440,0.9,1.0,24,0.8,0.98,0.03,Continuous operation to provide primary power supply
+Standby/Backup,0.02,100,0.95,0.1,2,1.5,1.1,-0.05,Operates only during grid outages for emergency power
+Grid Support,0.4,3500,0.75,3.0,8,1.1,1.02,0.0,Supports grid stability and provides ancillary services
+Island Mode,0.95,8320,0.65,1.0,24,0.9,1.0,0.0,Operates independently from the main electrical grid
+Load Following,0.6,5250,0.55,4.0,6,1.3,1.08,-0.03,Adjusts output to match variable load requirements

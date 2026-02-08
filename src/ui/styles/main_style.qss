@@ -1,0 +1,110 @@
+/* Main stylesheet for the application */
+
+QMainWindow {
+    background-color: #ecf0f1;
+}
+
+/* Scroll bars */
+QScrollBar:vertical {
+    border: none;
+    background: #bdc3c7;
+    width: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background: #7f8c8d;
+    border-radius: 5px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #5d6d7e;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    border: none;
+    background: none;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #2980b9;
+}
+
+QPushButton:pressed {
+    background-color: #21618c;
+}
+
+/* Line edits */
+QLineEdit {
+    border: 2px solid #bdc3c7;
+    border-radius: 6px;
+    padding: 8px;
+    background: white;
+    selection-background-color: #3498db;
+}
+
+QLineEdit:focus {
+    border-color: #3498db;
+}
+
+/* Combo boxes */
+QComboBox {
+    border: 2px solid #bdc3c7;
+    border-radius: 6px;
+    padding: 8px;
+    background: white;
+    min-height: 30px;
+}
+
+QComboBox::drop-down {
+    border: none;
+}
+
+QComboBox::down-arrow {
+    image: url(down_arrow.png);
+    width: 12px;
+    height: 12px;
+}
+
+QComboBox QAbstractItemView {
+    border: 2px solid #bdc3c7;
+    background: white;
+    selection-background-color: #3498db;
+}
+
+/* Progress bars */
+QProgressBar {
+    border: 2px solid #bdc3c7;
+    border-radius: 5px;
+    text-align: center;
+    background: white;
+}
+
+QProgressBar::chunk {
+    background-color: #3498db;
+    border-radius: 3px;
+}
+
+/* Labels */
+QLabel {
+    color: #2c3e50;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Cards and frames */
+QFrame {
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #dfe6e9;
+}

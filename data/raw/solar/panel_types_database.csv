@@ -1,0 +1,11 @@
+model,power_w,efficiency_percent,temp_coeff,technology,price_per_w
+SunPower Maxeon 3,400,22.6,-0.29,Monocrystalline Silicon,0.85
+LG Neon R,380,22.0,-0.3,Monocrystalline Silicon,0.78
+Panasonic HIT,370,21.2,-0.26,HJT,0.82
+REC Alpha Pure,410,22.3,-0.24,PERC,0.72
+Jinko Tiger Pro,585,21.4,-0.35,Monocrystalline Silicon,0.65
+Trina Vertex,550,21.1,-0.34,Monocrystalline Silicon,0.62
+Canadian Solar HiDM,445,21.3,-0.34,Monocrystalline Silicon,0.68
+First Solar Series 6,460,18.6,-0.28,Thin Film (CdTe),0.58
+Q Cells Q.PEAK DUO,400,20.6,-0.34,Monocrystalline Silicon,0.7
+Longi Hi-MO 5,540,21.3,-0.35,Monocrystalline Silicon,0.6

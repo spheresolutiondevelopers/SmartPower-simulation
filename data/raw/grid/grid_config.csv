@@ -1,0 +1,26 @@
+Parameter,Value,Unit,Description,Category,Min Value,Max Value,Default Value,Widget Type,Options
+grid_capacity_kw,1000,kW,Total grid capacity,Grid Connection,100,10000,1000,SpinBox,
+voltage_level,low,,Grid voltage level,Grid Connection,,,low,ComboBox,"low,medium,high,transmission"
+connection_type,three_phase,,Grid connection type,Grid Connection,,,three_phase,ComboBox,"single_phase,three_phase,split_phase,dc"
+grid_impedance,2.5,%,Grid impedance percentage,Grid Connection,0.1,10.0,2.5,DoubleSpinBox,
+power_factor_min,0.9,,Minimum power factor,Grid Connection,0.8,1.0,0.9,DoubleSpinBox,
+power_factor_max,1.0,,Maximum power factor,Grid Connection,0.9,1.0,1.0,DoubleSpinBox,
+tou_pricing,true,,Enable time-of-use pricing,Pricing,,,true,CheckBox,
+peak_price,0.25,$/kWh,Peak electricity price,Pricing,0.01,2.0,0.25,DoubleSpinBox,
+offpeak_price,0.15,$/kWh,Off-peak electricity price,Pricing,0.01,2.0,0.15,DoubleSpinBox,
+export_price,0.08,$/kWh,Export to grid price,Pricing,0.0,1.0,0.08,DoubleSpinBox,
+demand_charge,15.0,$/kW-m,Monthly demand charge,Pricing,0.0,50.0,15.0,DoubleSpinBox,
+peak_hours_start,17.0,hours,Peak hours start time,Pricing,0.0,24.0,17.0,DoubleSpinBox,
+peak_hours_end,21.0,hours,Peak hours end time,Pricing,0.0,24.0,21.0,DoubleSpinBox,
+blackout_probability,0.01,%,Probability of blackout,Stability,0.0,10.0,0.01,DoubleSpinBox,
+avg_outage_duration,2.0,hours,Average outage duration,Stability,0.1,24.0,2.0,DoubleSpinBox,
+saidi,120.0,min/year,System Average Interruption Duration Index,Stability,0.0,1000.0,120.0,DoubleSpinBox,
+saifi,1.2,/year,System Average Interruption Frequency Index,Stability,0.0,100.0,1.2,DoubleSpinBox,
+voltage_stability_margin,10.0,%,Voltage stability margin,Stability,1.0,20.0,10.0,DoubleSpinBox,
+grid_standard,ieee_1547,,Grid interconnection standard,Grid Codes,,,ieee_1547,ComboBox,"ieee_1547,iec_61727,vde_ar_n_4105,as_nzs_4777,g98_g99,cei_0_21,jis_c_4412,custom"
+frequency_min,59.3,Hz,Minimum frequency,Grid Codes,47.0,50.0,59.3,DoubleSpinBox,
+frequency_max,60.5,Hz,Maximum frequency,Grid Codes,50.0,52.0,60.5,DoubleSpinBox,
+voltage_min,88.0,%,Minimum voltage,Grid Codes,80.0,100.0,88.0,DoubleSpinBox,
+voltage_max,110.0,%,Maximum voltage,Grid Codes,100.0,120.0,110.0,DoubleSpinBox,
+anti_islanding,true,,Anti-islanding protection,Grid Codes,,,true,CheckBox,
+fault_ride_through,true,,Fault ride-through capability,Grid Codes,,,true,CheckBox,

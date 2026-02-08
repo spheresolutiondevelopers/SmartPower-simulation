@@ -1,0 +1,11 @@
+Appliance Name,Power (kW),Duration (hrs),Start Hour,Probability (%)
+Refrigerator,0.15,24,0,100
+Lights,0.4,5,18,80
+TV,0.1,4,19,70
+Computer,0.15,3,9,40
+Washer,1.5,1.5,14,30
+Dryer,3.0,1.0,15,25
+Dishwasher,1.2,1.5,19,30
+Oven,2.0,0.5,18,20
+AC,3.5,4,14,60
+Heater,2.0,3,7,70

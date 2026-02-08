@@ -1,0 +1,11 @@
+model,capacity_kw,fuel_type,efficiency_percent,capital_cost_per_kw,om_cost_per_kwh,lifetime_years,manufacturer,voltage_v,phase,frequency_hz,noise_level_dba,dimensions_m,weight_kg,certifications,warranty_years,availability_percent,technology
+Cummins C225D5,200.0,Diesel,34.5,750.0,0.045,20,Unknown,480,3,60,75,N/A,0,N/A,1,95.0,Unknown
+Caterpillar CG170,170.0,Natural Gas,33.2,850.0,0.038,25,Unknown,480,3,60,75,N/A,0,N/A,1,95.0,Unknown
+Generac QT025,25.0,Diesel,32.0,900.0,0.055,15,Unknown,480,3,60,75,N/A,0,N/A,1,95.0,Unknown
+Kohler 200REOZ,200.0,Diesel,35.0,780.0,0.042,18,Unknown,480,3,60,75,N/A,0,N/A,1,95.0,Unknown
+MTU 12V4000,1160.0,Diesel,38.5,650.0,0.035,30,Unknown,480,3,60,75,N/A,0,N/A,1,95.0,Unknown
+GE Jenbacher J420,1420.0,Natural Gas,42.3,1200.0,0.03,25,Unknown,480,3,60,75,N/A,0,N/A,1,95.0,Unknown
+Capstone C200,200.0,Natural Gas,33.0,1100.0,0.025,20,Unknown,480,3,60,75,N/A,0,N/A,1,95.0,Unknown
+Himoinsa HMW-340,340.0,Diesel,36.0,720.0,0.048,15,Unknown,480,3,60,75,N/A,0,N/A,1,95.0,Unknown
+FG Wilson P125-4,125.0,Diesel,33.5,820.0,0.05,15,Unknown,480,3,60,75,N/A,0,N/A,1,95.0,Unknown
+Perkins 4016-61TRS1,1500.0,Diesel,39.0,680.0,0.04,25,Unknown,480,3,60,75,N/A,0,N/A,1,95.0,Unknown

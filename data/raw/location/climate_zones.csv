@@ -1,0 +1,9 @@
+climate_zone,description,avg_temp_min_c,avg_temp_max_c,avg_precipitation_mm,typical_latitudes
+🌴 Tropical,"Hot and humid year-round, near equator",20,35,2000,0°-23.5°
+🏜️ Arid/Desert,"Dry with little precipitation, extreme temperatures",-5,50,250,15°-35°
+🌤️ Temperate,Moderate temperatures with distinct seasons,-10,30,1000,30°-60°
+❄️ Continental,Large temperature differences between seasons,-20,35,750,40°-70°
+🧊 Polar,"Cold year-round, near poles or high altitudes",-30,10,250,60°-90°
+🍋 Mediterranean,"Hot, dry summers and mild, wet winters",5,40,500,30°-45°
+🌴 Subtropical,Similar to tropical but with cooler winters,10,35,1500,23.5°-40°
+⛰️ Highland,"Climate varies with elevation, mountainous regions",-5,25,1000,Varies with elevation

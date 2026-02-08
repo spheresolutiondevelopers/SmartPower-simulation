@@ -1,0 +1,141 @@
+2026-02-08 09:05:16,415 - SmartGridSimulation - INFO - Weather debugger initialized
+2026-02-08 09:05:16,420 - SmartGridSimulation - INFO - ============================================================
+2026-02-08 09:05:16,422 - SmartGridSimulation - INFO - INITIALIZING SIMULATION COMPONENTS
+2026-02-08 09:05:16,424 - SmartGridSimulation - INFO - ============================================================
+2026-02-08 09:05:16,425 - SmartGridSimulation - INFO - 1. Loading location data from CSV...
+2026-02-08 09:05:16,619 - SmartGridSimulation - INFO -    Location: 🗽 New York Microgrid (40.7128, -74.006)
+2026-02-08 09:05:16,620 - SmartGridSimulation - INFO - 2. Initializing WeatherSimulator...
+2026-02-08 09:05:16,705 - SmartGridSimulation - INFO -    Weather simulator initialized (data will be downloaded on start)
+2026-02-08 09:05:16,708 - SmartGridSimulation - INFO - 3. Initializing BatterySystem...
+2026-02-08 09:05:16,778 - SmartGridSimulation - INFO -    ✓ Battery: 100 kWh, 0% initial SOC
+2026-02-08 09:05:16,779 - SmartGridSimulation - INFO - 4. Initializing SolarPanelSystem...
+2026-02-08 09:05:17,196 - SmartGridSimulation - INFO -    ✓ Solar: 10.0 kW at (40.7128, -74.006)
+2026-02-08 09:05:17,198 - SmartGridSimulation - INFO - 5. Creating houses...
+2026-02-08 09:05:17,233 - SmartGridSimulation - INFO -    ✓ Created 10 houses
+2026-02-08 09:05:17,234 - SmartGridSimulation - INFO - 6. Loading grid configuration...
+2026-02-08 09:05:17,259 - SmartGridSimulation - INFO -    ✓ Grid: 1000 kW
+2026-02-08 09:05:17,260 - SmartGridSimulation - INFO - ============================================================
+2026-02-08 09:05:17,262 - SmartGridSimulation - INFO - ALL COMPONENTS INITIALIZED SUCCESSFULLY
+2026-02-08 09:05:17,263 - SmartGridSimulation - INFO - ============================================================
+2026-02-08 09:05:17,265 - SmartGridSimulation - INFO - SmartGridSimulation initialized - Time managed by TimeSelectionManager
+Could not parse stylesheet of object QCheckBox(0x1e8678f9400)
+Could not parse stylesheet of object QCheckBox(0x1e8678f8e90)
+Could not parse stylesheet of object QCheckBox(0x1e8678f8580)
+Could not parse stylesheet of object QCheckBox(0x1e8678f95d0)
+Could not parse stylesheet of object QCheckBox(0x1e8678f9400)
+Could not parse stylesheet of object QCheckBox(0x1e8678f8e90)
+Could not parse stylesheet of object QCheckBox(0x1e8678f8580)
+Could not parse stylesheet of object QCheckBox(0x1e8678f95d0)
+Could not parse stylesheet of object QCheckBox(0x1e8678f7e40)
+Could not parse stylesheet of object QCheckBox(0x1e8678f7e40)
+Could not parse stylesheet of object QCheckBox(0x1e8678f9400)
+Could not parse stylesheet of object QCheckBox(0x1e8678f8e90)
+Could not parse stylesheet of object QCheckBox(0x1e8678f8580)
+Could not parse stylesheet of object QCheckBox(0x1e8678f95d0)
+Could not parse stylesheet of object QCheckBox(0x1e8678f7e40)
+Could not parse stylesheet of object QRadioButton(0x1e867cfb1b0)
+Could not parse stylesheet of object QRadioButton(0x1e867cfa8a0)
+Could not parse stylesheet of object QRadioButton(0x1e867cfaa70)
+Could not parse stylesheet of object QRadioButton(0x1e867cfb1b0)
+Could not parse stylesheet of object QRadioButton(0x1e867cfa8a0)
+Could not parse stylesheet of object QRadioButton(0x1e867cfaa70)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6af0)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6af0)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6010)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6e90)
+Could not parse stylesheet of object QCheckBox(0x1e867ed77a0)
+Could not parse stylesheet of object QCheckBox(0x1e867ed5700)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7970)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7b40)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7d10)
+Could not parse stylesheet of object QCheckBox(0x1e867ed5e40)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6010)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6e90)
+Could not parse stylesheet of object QCheckBox(0x1e867ed77a0)
+Could not parse stylesheet of object QCheckBox(0x1e867ed5700)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7970)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7b40)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7d10)
+Could not parse stylesheet of object QCheckBox(0x1e867ed5e40)
+Could not parse stylesheet of object QRadioButton(0x1e867cfb1b0)
+Could not parse stylesheet of object QRadioButton(0x1e867cfa8a0)
+Could not parse stylesheet of object QRadioButton(0x1e867cfaa70)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6af0)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6010)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6e90)
+Could not parse stylesheet of object QCheckBox(0x1e867ed77a0)
+Could not parse stylesheet of object QCheckBox(0x1e867ed5700)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7970)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7b40)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7d10)
+Could not parse stylesheet of object QCheckBox(0x1e867ed5e40)
+Could not parse stylesheet of object QLabel(0x1e868a939c0)
+Could not parse stylesheet of object QLabel(0x1e868a939c0)
+Could not parse stylesheet of object QLabel(0x1e868a92df0)
+Could not parse stylesheet of object QLabel(0x1e868a92df0)
+Could not parse stylesheet of object QLabel(0x1e868a91800)
+Could not parse stylesheet of object QLabel(0x1e868a91800)
+Could not parse stylesheet of object QLabel(0x1e868a90210)
+Could not parse stylesheet of object QLabel(0x1e868a90210)
+Could not parse stylesheet of object QCheckBox(0x1e868ea5d60)
+Could not parse stylesheet of object QCheckBox(0x1e868ea5d60)
+Could not parse stylesheet of object QLabel(0x1e868a939c0)
+Could not parse stylesheet of object QLabel(0x1e868a92df0)
+Could not parse stylesheet of object QLabel(0x1e868a91800)
+Could not parse stylesheet of object QLabel(0x1e868a90210)
+Could not parse stylesheet of object QCheckBox(0x1e868ea5d60)
+Could not parse stylesheet of object QRadioButton(0x1e867cfaa70)
+Could not parse stylesheet of object QCheckBox(0x1e8678f95d0)
+Could not parse stylesheet of object QCheckBox(0x1e8678f8580)
+Could not parse stylesheet of object QCheckBox(0x1e868ea5d60)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7970)
+Could not parse stylesheet of object QCheckBox(0x1e8678f7e40)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6010)
+Could not parse stylesheet of object QLabel(0x1e868a91800)
+Could not parse stylesheet of object QRadioButton(0x1e867cfa8a0)
+Could not parse stylesheet of object QLabel(0x1e868a90210)
+Could not parse stylesheet of object QCheckBox(0x1e8678f9400)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7b40)
+Could not parse stylesheet of object QCheckBox(0x1e867ed5e40)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6e90)
+Could not parse stylesheet of object QCheckBox(0x1e8678f8e90)
+Could not parse stylesheet of object QCheckBox(0x1e867ed77a0)
+Could not parse stylesheet of object QRadioButton(0x1e867cfb1b0)
+Could not parse stylesheet of object QLabel(0x1e868a939c0)
+Could not parse stylesheet of object QLabel(0x1e868a92df0)
+Could not parse stylesheet of object QCheckBox(0x1e867ed7d10)
+Could not parse stylesheet of object QCheckBox(0x1e867ed6af0)
+Could not parse stylesheet of object QCheckBox(0x1e867ed5700)
+Traceback (most recent call last):
+  File "C:\Users\faris\OneDrive\developer\smartgrid-optimization\src\ui\tabs\configuration\grid_tab.py", line 1384, in on_config_changed
+    self.config = self.get_config()
+                  ~~~~~~~~~~~~~~~^^
+  File "C:\Users\faris\OneDrive\developer\smartgrid-optimization\src\ui\tabs\configuration\grid_tab.py", line 1390, in get_config
+    voltage_text = self.voltage_combo.currentText()
+                   ^^^^^^^^^^^^^^^^^^
+AttributeError: 'GridTab' object has no attribute 'voltage_combo'
+2026-02-08 09:08:06,037 - SmartGridSimulation - INFO - Time range updated: 2026-01-31 18:46:00 to 2026-02-07 18:46:00
+2026-02-08 09:08:06,043 - SmartGridSimulation - INFO - Duration: 168 hours
+2026-02-08 09:08:06,046 - SmartGridSimulation - INFO - ==================================================
+2026-02-08 09:08:06,049 - SmartGridSimulation - INFO - 🌤️ WEATHER DATA DOWNLOAD
+2026-02-08 09:08:06,051 - SmartGridSimulation - INFO - ==================================================
+2026-02-08 09:08:06,052 - SmartGridSimulation - INFO - 📥 Downloading weather data for: 2026-01-31 to 2026-02-07
+2026-02-08 09:08:07,953 - SmartGridSimulation - INFO -    Found cached data: 192 records
+2026-02-08 09:08:07,963 - SmartGridSimulation - INFO -    Forcing fresh download for accurate simulation...
+2026-02-08 09:08:07,965 - SmartGridSimulation - INFO -    Initiating API download...
+2026-02-08 09:08:09,436 - SmartGridSimulation - INFO -    ✅ FRESH API DATA: Downloaded 192 weather records
+2026-02-08 09:08:09,443 - SmartGridSimulation - INFO - ==================================================
+2026-02-08 09:08:09,446 - SmartGridSimulation - INFO - ============================================================
+2026-02-08 09:08:09,447 - SmartGridSimulation - INFO - 🚀 STARTING SIMULATION
+2026-02-08 09:08:09,448 - SmartGridSimulation - INFO - ============================================================
+2026-02-08 09:08:09,450 - SmartGridSimulation - INFO - Period: 2026-01-31 18:46:00 to 2026-02-07 18:46:00
+2026-02-08 09:08:09,451 - SmartGridSimulation - INFO - Duration: 168 hours
+2026-02-08 09:08:09,452 - SmartGridSimulation - INFO - Speed: 1.0x real-time
+2026-02-08 09:08:09,454 - SmartGridSimulation - INFO - Weather data: 192 records (API_DOWNLOADED)
+2026-02-08 09:08:09,464 - SmartGridSimulation - INFO -    First: 2026-01-31 00:00:00 - Temp: -15.6°C
+2026-02-08 09:08:09,466 - SmartGridSimulation - INFO -    Last:  2026-02-07 23:00:00 - Temp: -16.9°C
+2026-02-08 09:08:09,467 - SmartGridSimulation - INFO - ============================================================
+2026-02-08 09:08:09,497 - SmartGridSimulation - INFO - Simulation loop started. Processing 168 hours...
+2026-02-08 09:08:09,654 - SmartGridSimulation - INFO - Hour 1/168 (2026-01-31 18:00) [API]: Load=40.5kW, Solar=0.0kW, Battery=+0.0kW (0.0%), Grid=+40.5kW
+2026-02-08 09:08:10,821 - SmartGridSimulation - INFO - Hour 2/168 (2026-01-31 19:00) [API]: Load=44.0kW, Solar=0.0kW, Battery=+0.0kW (0.0%), Grid=+44.0kW
+2026-02-08 09:08:11,934 - SmartGridSimulation - INFO - Hour 3/168 (2026-01-31 20:00) [API]: Load=36.8kW, Solar=0.0kW, Battery=+0.0kW (0.0%), Grid=+36.8kW

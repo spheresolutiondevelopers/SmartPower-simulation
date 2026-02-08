@@ -1,0 +1,21 @@
+koppen_code,display_name,description,temperature_criteria_c,precipitation_criteria_mm
+Af,🌴 Af - Tropical rainforest,Tropical rainforest climate,All months > 18°C,> 60 monthly
+Am,🌧️ Am - Tropical monsoon,Tropical monsoon climate,"All months > 18°C, short dry season",> 1000 annual
+Aw,🌿 Aw - Tropical savanna,Tropical savanna climate,"All months > 18°C, winter dry season",< 60 in driest month
+BWh,🔥 BWh - Hot desert,Hot desert climate,"Arid, hot",< 250 annual
+BWk,❄️ BWk - Cold desert,Cold desert climate,"Arid, cold",< 250 annual
+BSh,🏜️ BSh - Hot semi-arid,Hot semi-arid climate,"Semi-arid, hot",250-500 annual
+BSk,🌵 BSk - Cold semi-arid,Cold semi-arid climate,"Semi-arid, cold",250-500 annual
+Cfa,🌳 Cfa - Humid subtropical,Humid subtropical climate,"Coldest month > 0°C, warmest > 22°C",No dry season
+Cfb,🌊 Cfb - Temperate oceanic,Temperate oceanic climate,"Coldest month > 0°C, warmest < 22°C",No dry season
+Cfc,🌫️ Cfc - Subpolar oceanic,Subpolar oceanic climate,"Coldest month > 0°C, warmest < 10°C",No dry season
+Csa,☀️ Csa - Hot-summer Mediterranean,Hot-summer Mediterranean climate,"Coldest month > 0°C, dry summer",Dry summer
+Csb,🌤️ Csb - Warm-summer Mediterranean,Warm-summer Mediterranean climate,"Coldest month > 0°C, dry summer, warmest < 22°C",Dry summer
+Cwa,🌦️ Cwa - Monsoon-influenced humid subtropical,Monsoon-influenced humid subtropical,"Coldest month > 0°C, dry winter",Dry winter
+Cwb,⛰️ Cwb - Subtropical highland,Subtropical highland climate,"Coldest month > 0°C, dry winter, warmest < 22°C",Dry winter
+Dfa,🔥 Dfa - Hot-summer humid continental,Hot-summer humid continental,"Coldest month < 0°C, warmest > 22°C",No dry season
+Dfb,🌡️ Dfb - Warm-summer humid continental,Warm-summer humid continental,"Coldest month < 0°C, warmest < 22°C",No dry season
+Dfc,❄️ Dfc - Subarctic,Subarctic climate,"Coldest month < 0°C, warmest > 10°C",No dry season
+Dfd,🥶 Dfd - Extremely cold subarctic,Extremely cold subarctic,"Coldest month < -38°C, warmest > 10°C",No dry season
+ET,🏔️ ET - Tundra,Tundra climate,Warmest month < 10°C,< 250 annual
+EF,🧊 EF - Ice cap,Ice cap climate,All months < 0°C,< 250 annual

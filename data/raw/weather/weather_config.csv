@@ -1,0 +1,2 @@
+data_source,use_real_data,location_lat,location_lon,city,timezone,api_provider,api_key,update_frequency,cache_enabled,cache_days,forecast_days,historical_days,param_temperature,param_humidity,param_solar_irradiance,param_cloud_cover,param_wind_speed,param_precipitation,param_wind_direction,param_pressure,created_at,updated_at,is_active
+real_api,True,40.7128,-74.006,"🗽 New York, USA",auto,open_meteo,,60,True,7,7,30,True,True,True,True,True,False,False,False,2026-02-03T20:19:41.189235,2026-02-03T20:19:41.304018,True
