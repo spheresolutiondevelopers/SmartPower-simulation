@@ -24,9 +24,15 @@ import os
 import math
 
 # FIX FOR WINDOWS EMOJI ENCODING
+# FIX FOR WINDOWS EMOJI ENCODING
 if sys.platform == "win32":
-    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
-    sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
+    # Safe handling for both console and bundled applications
+    if sys.stdout is not None and hasattr(sys.stdout, 'buffer'):
+        sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+    
+    if sys.stderr is not None and hasattr(sys.stderr, 'buffer'):
+        sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
+    
     os.environ["PYTHONIOENCODING"] = "utf-8"
 
 # Add src to path for standalone execution

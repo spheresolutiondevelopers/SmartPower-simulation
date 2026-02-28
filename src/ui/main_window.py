@@ -61,16 +61,11 @@ class MainWindow(QMainWindow):
         self.title_bar = TitleBar(self)
         main_layout.addWidget(self.title_bar)
         
-        # Content area
+        # Content area (without navigation sidebar)
         content_widget = QWidget()
         content_layout = QHBoxLayout(content_widget)
         content_layout.setContentsMargins(0, 0, 0, 0)
         content_layout.setSpacing(0)
-        
-        # Add navigation sidebar
-        self.navigation = NavigationSidebar()
-        self.navigation.setObjectName("navigationSidebar")
-        content_layout.addWidget(self.navigation)
         
         # Create page container
         self.page_container = QStackedWidget()
@@ -88,6 +83,61 @@ class MainWindow(QMainWindow):
         
         # Apply initial styles
         self.apply_styles()
+        
+        # Create floating navigation (hidden initially)
+        self.setup_floating_navigation()
+    
+    def setup_floating_navigation(self):
+        """Setup floating navigation popup"""
+        # Create navigation sidebar as a separate widget
+        self.navigation = NavigationSidebar()
+        self.navigation.setObjectName("navigationSidebar")
+        self.navigation.setParent(self)
+        self.navigation.hide()  # Initially hidden
+        
+        # Position navigation below title bar
+        self.update_navigation_position()
+        
+        # Connect menu button signal
+        self.title_bar.menu_clicked.connect(self.toggle_navigation)
+        
+        # Connect navigation signals
+        self.setup_navigation_connections()
+    
+    def setup_navigation_connections(self):
+        """Setup navigation signal connections"""
+        self.navigation.dashboard_clicked.connect(self.show_dashboard)
+        self.navigation.configuration_clicked.connect(self.show_configuration)
+        self.navigation.reports_clicked.connect(self.show_reports)
+        self.navigation.settings_clicked.connect(self.show_settings)
+        self.navigation.help_clicked.connect(self.show_help)
+        
+        # Connect page change to hide navigation
+        self.navigation.dashboard_clicked.connect(self.hide_navigation)
+        self.navigation.configuration_clicked.connect(self.hide_navigation)
+        self.navigation.reports_clicked.connect(self.hide_navigation)
+        self.navigation.settings_clicked.connect(self.hide_navigation)
+        self.navigation.help_clicked.connect(self.hide_navigation)
+    
+    def update_navigation_position(self):
+        """Update navigation popup position"""
+        if self.navigation.isVisible():
+            # Position below title bar, aligned with left edge
+            pos = self.title_bar.mapTo(self, self.title_bar.menu_button_pos())
+            self.navigation.move(pos.x(), pos.y() + self.title_bar.height())
+    
+    def toggle_navigation(self):
+        """Toggle navigation visibility"""
+        if self.navigation.isVisible():
+            self.navigation.hide()
+        else:
+            self.update_navigation_position()
+            self.navigation.show()
+            self.navigation.raise_()  # Ensure it's on top
+    
+    def hide_navigation(self):
+        """Hide navigation popup"""
+        self.navigation.hide()
     
     def setup_pages(self):
         """Setup application pages"""
@@ -125,24 +175,10 @@ class MainWindow(QMainWindow):
     
     def setup_connections(self):
         """Setup signal connections"""
-        # Navigation signals
-        self.navigation.dashboard_clicked.connect(self.show_dashboard)
-        self.navigation.configuration_clicked.connect(self.show_configuration)
-        self.navigation.reports_clicked.connect(self.show_reports)
-        self.navigation.settings_clicked.connect(self.show_settings)
-        self.navigation.help_clicked.connect(self.show_help)
-        
         # Window control signals from title bar
         self.title_bar.minimize_clicked.connect(self.showMinimized)
         self.title_bar.maximize_clicked.connect(self.toggle_maximized)
         self.title_bar.close_clicked.connect(self.close)
-        
-        # Update title bar maximize button when window state changes
-        def changeEvent(self, event):
-            """Handle window state changes"""
-            if event.type() == QEvent.WindowStateChange:
-                self.title_bar.update_maximize_button(self.isMaximized())
-            super().changeEvent(event)
     
     def show_dashboard(self):
         """Show dashboard page"""
@@ -221,3 +257,13 @@ class MainWindow(QMainWindow):
         super().resizeEvent(event)
         # Update title bar maximize button
         self.title_bar.update_maximize_button(self.isMaximized())
+        # Update navigation position if visible
+        if self.navigation.isVisible():
+            self.update_navigation_position()
+    
+    def moveEvent(self, event):
+        """Handle window move event"""
+        super().moveEvent(event)
+        # Update navigation position if visible
+        if self.navigation.isVisible():
+            self.update_navigation_position()

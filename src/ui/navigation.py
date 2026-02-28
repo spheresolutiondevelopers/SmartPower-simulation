@@ -195,6 +195,8 @@ class NavigationSidebar(QWidget):
         self.setStyleSheet("""
             QWidget#navigationSidebar {
                 background-color: #2c3e50;
+                border: 1px solid #34495e;
+                border-radius: 5px;
             }
             QLabel#headerLabel {
                 color: #f39c12;

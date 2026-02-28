@@ -1,11 +1,11 @@
 {
   "hour": 0,
-  "timestamp": "2026-02-08T12:40:38.538330",
+  "timestamp": "2026-02-28T08:08:01.709440",
   "weather_data": {
-    "temperature": -17.6,
-    "humidity": 64.0,
-    "wind_speed": 20.7,
+    "temperature": -15.9,
+    "humidity": 57.0,
+    "wind_speed": 22.2,
     "solar_irradiance": 0.0,
-    "cloud_cover": 0.0
+    "cloud_cover": 5.0
   }
 }
